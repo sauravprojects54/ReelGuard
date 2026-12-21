@@ -1,0 +1,5 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources>
+    <string name="app_name">ReelGuard</string>
+    <string name="service_desc">Counts the Instagram reels and YouTube Shorts you scroll, and shows a study reminder with an aptitude question every few reels. It reads only which screen is open. Nothing leaves your phone.</string>
+</resources>
